@@ -2,7 +2,7 @@
 ## Data Immersion & Wrangling
 
 ### 👤 Intern Name
-Srikanth V
+Gobika Sree
 
 ### 🏢 Organization
 ApexPlanet Software Pvt. Ltd.
@@ -97,11 +97,11 @@ This task establishes a strong foundation for subsequent analytics tasks.
 ---
 
 ## 🔗 Links
-- **LinkedIn Video Submission:** [Paste Link Here]
 - **Internship Platform Submission:** ApexPlanet Internship Portal
 
 ---
 
 
 ⭐ *This repository is part of my Data Analytics Internship portfolio at ApexPlanet Software Pvt. Ltd.*
+
 
